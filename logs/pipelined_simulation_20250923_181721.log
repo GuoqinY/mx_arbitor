@@ -1,0 +1,6 @@
+=== Running Pipelined Arbiter Testbench at Tue Sep 23 18:17:21 EDT 2025 ===
+Command: ./tb_main_pipelined_sim
+Configuration: arbitor_core_pipelined.sv with +1 cycle slave interface delay
+
+/bin/sh: 1: ./tb_main_pipelined_sim: not found
+=== Pipelined Testbench Complete at Tue Sep 23 18:17:21 EDT 2025 ===

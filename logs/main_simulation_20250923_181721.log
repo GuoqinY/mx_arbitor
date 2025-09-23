@@ -1,0 +1,6 @@
+=== Running Baseline Arbiter Testbench at Tue Sep 23 18:17:21 EDT 2025 ===
+Command: ./tb_main_sim
+Configuration: Original arbitor_core.sv (baseline)
+
+/bin/sh: 1: ./tb_main_sim: not found
+=== Baseline Testbench Complete at Tue Sep 23 18:17:21 EDT 2025 ===

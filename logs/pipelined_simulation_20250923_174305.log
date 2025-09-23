@@ -1,0 +1,57 @@
+=== Running Pipelined Testbench at Tue Sep 23 17:43:05 EDT 2025 ===
+Command: ./demo_pipelined_sim
+Configuration: Pipelined arbiter with +1 cycle slave interface delay
+
+=== Arbiter Core Performance Demonstration (PIPELINED) ===
+Configuration:
+  Masters: 4, Slaves: 2
+  Data Width: 32 bits, Address Width: 32 bits
+  Clock Period: 10ns (100MHz)
+  Slave 0 Read Latency: 3 cycles (2 + 1 pipeline)
+  Slave 1 Read Latency: 4 cycles (3 + 1 pipeline)
+  Arbitration: Round-robin
+  PIPELINE: +1 cycle on slave interface
+
+Test 1: Sequential Access Pattern
+=== Test 1: Sequential Access Pattern Results ===
+Test Duration: 1160.00 ns (116 cycles)
+Total Transactions: 0
+Completed Transactions: 0
+Throughput: 0.00 M transactions/sec
+Bandwidth: 0.00 Mbps
+Average Latency: 0.00 cycles (0.00 ns)
+Efficiency: 0.0%
+Bus Utilization: 0.0%
+
+Test 2: Concurrent Access with Contention
+=== Test 2: Concurrent Access with Contention Results ===
+Test Duration: 900.00 ns (90 cycles)
+Total Transactions: 0
+Completed Transactions: 0
+Throughput: 0.00 M transactions/sec
+Bandwidth: 0.00 Mbps
+Average Latency: 0.00 cycles (0.00 ns)
+Efficiency: 0.0%
+Bus Utilization: 0.0%
+
+Test 3: High Contention (All masters -> Slave 0)
+=== Test 3: High Contention (All masters -> Slave 0) Results ===
+Test Duration: 400.00 ns (40 cycles)
+Total Transactions: 0
+Completed Transactions: 0
+Throughput: 0.00 M transactions/sec
+Bandwidth: 0.00 Mbps
+Average Latency: 0.00 cycles (0.00 ns)
+Efficiency: 0.0%
+Bus Utilization: 0.0%
+
+=== Performance Summary ===
+The PIPELINED arbiter demonstrates:
+- Round-robin fairness among competing masters
+- Efficient bandwidth utilization
+- Predictable latency based on slave characteristics + pipeline
+- Scalable performance under various traffic patterns
+- PIPELINE IMPACT: +1 cycle latency on slave interface
+
+=== Test Complete ===
+=== Pipelined Testbench Complete at Tue Sep 23 17:43:05 EDT 2025 ===

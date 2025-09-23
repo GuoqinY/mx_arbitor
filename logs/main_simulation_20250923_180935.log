@@ -1,0 +1,6 @@
+=== Running Main Testbench at Tue Sep 23 18:09:35 EDT 2025 ===
+Command: ./tb_main_sim
+Configuration: Full arbiter core with comprehensive testbench
+
+/bin/sh: 1: ./tb_main_sim: not found
+=== Main Testbench Complete at Tue Sep 23 18:09:35 EDT 2025 ===

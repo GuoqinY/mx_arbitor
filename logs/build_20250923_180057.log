@@ -1,0 +1,6 @@
+Compiling pipelined testbench...
+tb_main.sv:76: error: Unknown module type: arbiter_core
+3 error(s) during elaboration.
+*** These modules were missing:
+        arbiter_core referenced 1 times.
+***

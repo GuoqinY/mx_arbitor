@@ -1,0 +1,93 @@
+Compiling pipelined testbench...
+tb_main.sv:243: error: Scope index expression is not constant: j
+tb_main.sv:243: error: Scope index expression is not constant: j
+tb_main.sv:243: error: Enable of unknown task ``accepted_q[j].delete''.
+tb_main.sv:260: error: Scope index expression is not constant: j
+tb_main.sv:260: error: Scope index expression is not constant: j
+tb_main.sv:260: error: Enable of unknown task ``accepted_q[j].push_back''.
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arbitor_core_pipelined.sv:257: warning: Port 6 (i_val) of arb_req expects 2 bits, got 1.
+arbitor_core_pipelined.sv:257:        : Padding 1 high bits of the port.
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arbitor_core_pipelined.sv:257: warning: Port 6 (i_val) of arb_req expects 2 bits, got 1.
+arbitor_core_pipelined.sv:257:        : Padding 1 high bits of the port.
+arbitor_core_pipelined.sv:281: error: port ``i_wr'' is not a port of inst.
+arbitor_core_pipelined.sv:281: error: port ``i_wdata'' is not a port of inst.
+arbitor_core_pipelined.sv:281: error: port ``i_rd'' is not a port of inst.
+arbitor_core_pipelined.sv:281: error: port ``o_rdata'' is not a port of inst.
+arbitor_core_pipelined.sv:281: error: port ``o_empty'' is not a port of inst.
+arbitor_core_pipelined.sv:281: error: port ``o_full'' is not a port of inst.
+arbitor_core_pipelined.sv:281: error: port ``i_wr'' is not a port of inst.
+arbitor_core_pipelined.sv:281: error: port ``i_wdata'' is not a port of inst.
+arbitor_core_pipelined.sv:281: error: port ``i_rd'' is not a port of inst.
+arbitor_core_pipelined.sv:281: error: port ``o_rdata'' is not a port of inst.
+arbitor_core_pipelined.sv:281: error: port ``o_empty'' is not a port of inst.
+arbitor_core_pipelined.sv:281: error: port ``o_full'' is not a port of inst.
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arbitor_core_pipelined.sv:338: error: port ``i_wr'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``i_wdata'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``i_rd'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``o_rdata'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``o_empty'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``o_full'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``i_wr'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``i_wdata'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``i_rd'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``o_rdata'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``o_empty'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``o_full'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``i_wr'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``i_wdata'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``i_rd'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``o_rdata'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``o_empty'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``o_full'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``i_wr'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``i_wdata'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``i_rd'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``o_rdata'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``o_empty'' is not a port of inst.
+arbitor_core_pipelined.sv:338: error: port ``o_full'' is not a port of inst.
+arbitor_core_pipelined.sv:215: error: A reference to a wire or reg (`i') is not allowed in a constant expression.
+arbitor_core_pipelined.sv:215: error: Array index expressions must be constant here.
+arbitor_core_pipelined.sv:221: error: A reference to a wire or reg (`m_sidx[i]') is not allowed in a constant expression.
+arbitor_core_pipelined.sv:221: error: Array index expressions must be constant here.
+arbitor_core_pipelined.sv:225: error: A reference to a wire or reg (`i') is not allowed in a constant expression.
+arbitor_core_pipelined.sv:225: error: Array index expressions must be constant here.
+arbitor_core_pipelined.sv:225: assert: elab_lval.cc:916: failed assertion rc
+Aborted (core dumped)

@@ -1,0 +1,61 @@
+=== Arbiter Core Build Started at Tue Sep 23 17:51:11 EDT 2025 ===
+Compiling simple testbench...
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arbitor_core.sv:179: error: A reference to a wire or reg (`i') is not allowed in a constant expression.
+arbitor_core.sv:179: error: Array index expressions must be constant here.
+arbitor_core.sv:185: error: A reference to a wire or reg (`m_sidx[i]') is not allowed in a constant expression.
+arbitor_core.sv:185: error: Array index expressions must be constant here.
+arbitor_core.sv:189: error: A reference to a wire or reg (`i') is not allowed in a constant expression.
+arbitor_core.sv:189: error: Array index expressions must be constant here.
+arbitor_core.sv:189: assert: elab_lval.cc:916: failed assertion rc
+Aborted (core dumped)
+Compiling pipelined testbench...
+arb_tb.sv:113: sorry: Unpacked structs not supported.
+arb_tb.sv:129: sorry: Unpacked structs not supported.
+arb_tb.sv:277: warning: Static variable initialization requires explicit lifetime in this context.
+arb_tb.sv:282: sorry: break statements not supported.
+arb_tb.sv:308: warning: task definition for "reset_system" has an empty port declaration list!
+arb_tb.sv:315: warning: task definition for "reset_counters" has an empty port declaration list!
+arb_tb.sv:329: warning: Static variable initialization requires explicit lifetime in this context.
+arb_tb.sv:330: warning: Static variable initialization requires explicit lifetime in this context.
+arb_tb.sv:331: warning: Static variable initialization requires explicit lifetime in this context.
+arb_tb.sv:332: warning: Static variable initialization requires explicit lifetime in this context.
+arb_tb.sv:333: warning: Static variable initialization requires explicit lifetime in this context.
+arb_tb.sv:334: warning: Static variable initialization requires explicit lifetime in this context.

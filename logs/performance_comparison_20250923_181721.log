@@ -1,0 +1,18 @@
+=== Performance Comparison Analysis at Tue Sep 23 18:17:21 EDT 2025 ===
+
+=== BASELINE ARBITER RESULTS ===
+Design: arbitor_core.sv (original)
+Results from: logs/main_simulation_20250923_181721.log
+
+=== PIPELINED ARBITER RESULTS ===
+Design: arbitor_core_pipelined.sv (+1 cycle slave interface delay)
+Results from: logs/pipelined_simulation_20250923_181721.log
+
+=== COMPARISON SUMMARY ===
+Expected Impact: +1 cycle latency on slave interface
+Trade-off: Latency vs. Clock Frequency
+  - Pipelined version enables higher clock frequencies
+  - Each transaction has +1 cycle latency
+  - Overall throughput may improve with higher clock
+
+=== Performance Analysis Complete at Tue Sep 23 18:17:21 EDT 2025 ===

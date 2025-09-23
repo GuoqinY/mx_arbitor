@@ -1,0 +1,53 @@
+Compiling main testbench...
+tb_main.sv:243: error: Scope index expression is not constant: j
+tb_main.sv:243: error: Scope index expression is not constant: j
+tb_main.sv:243: error: Enable of unknown task ``accepted_q[j].delete''.
+tb_main.sv:260: error: Scope index expression is not constant: j
+tb_main.sv:260: error: Scope index expression is not constant: j
+tb_main.sv:260: error: Enable of unknown task ``accepted_q[j].push_back''.
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arb_req.sv:63: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+arbitor_core.sv:179: error: A reference to a wire or reg (`i') is not allowed in a constant expression.
+arbitor_core.sv:179: error: Array index expressions must be constant here.
+arbitor_core.sv:185: error: A reference to a wire or reg (`m_sidx[i]') is not allowed in a constant expression.
+arbitor_core.sv:185: error: Array index expressions must be constant here.
+arbitor_core.sv:189: error: A reference to a wire or reg (`i') is not allowed in a constant expression.
+arbitor_core.sv:189: error: Array index expressions must be constant here.
+arbitor_core.sv:189: assert: elab_lval.cc:916: failed assertion rc
+Aborted (core dumped)

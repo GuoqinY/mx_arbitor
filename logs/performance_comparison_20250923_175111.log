@@ -1,0 +1,11 @@
+=== Performance Comparison Analysis at Tue Sep 23 17:51:11 EDT 2025 ===
+
+=== ORIGINAL ARBITER (NO PIPELINE) ===
+Using same testbench (arb_tb.sv) with original arbitor_core.sv
+/bin/sh: 1: ./tb_simple_sim: not found
+
+=== PIPELINED ARBITER (+1 CYCLE PIPELINE) ===
+Using same testbench (arb_tb.sv) with pipelined arbitor_core_pipelined.sv
+/bin/sh: 1: ./arb_tb_pipelined_sim: not found
+
+=== Performance Analysis Complete at Tue Sep 23 17:51:11 EDT 2025 ===
